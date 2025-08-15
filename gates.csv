@@ -1,0 +1,21 @@
+gate_id,compatible_aircraft,taxi_cost
+Air India_G1,['Air India'],100
+Air India_G2,['Air India'],110
+AirAsia India_G1,['AirAsia India'],120
+AirAsia India_G2,['AirAsia India'],130
+GoAir_G1,['GoAir'],140
+GoAir_G2,['GoAir'],150
+Jet Airways_G1,['Jet Airways'],160
+Jet Airways_G2,['Jet Airways'],170
+Jetlite_G1,['Jetlite'],180
+Jetlite_G2,['Jetlite'],190
+SpiceJet_G1,['SpiceJet'],200
+SpiceJet_G2,['SpiceJet'],210
+TestIndigo_G1,['TestIndigo'],220
+TestIndigo_G2,['TestIndigo'],230
+TruJet_G1,['TruJet'],240
+TruJet_G2,['TruJet'],250
+Vistara_G1,['Vistara'],260
+Vistara_G2,['Vistara'],270
+GEN_G1,"['Air India', 'AirAsia India', 'GoAir', 'Jet Airways', 'Jetlite', 'SpiceJet', 'TestIndigo', 'TruJet', 'Vistara']",200
+GEN_G2,"['Air India', 'AirAsia India', 'GoAir', 'Jet Airways', 'Jetlite', 'SpiceJet', 'TestIndigo', 'TruJet', 'Vistara']",210
